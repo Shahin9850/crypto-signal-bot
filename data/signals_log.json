@@ -15503,5 +15503,20 @@
       "sentiment": 1
     },
     "closed_time": "2026-12-02T10:07:58.277358+00:00"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "direction": "SELL",
+    "entry": 0.8015,
+    "sl": 0.8108085714285714,
+    "tp": 0.7828828571428571,
+    "timestamp": "2026-12-04T16:59:33.794437+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1
+    }
   }
 ]
