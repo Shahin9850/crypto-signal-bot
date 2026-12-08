@@ -15519,5 +15519,35 @@
       "entry_15m": 1
     },
     "closed_time": "2026-12-04T23:46:31.521388+00:00"
+  },
+  {
+    "symbol": "BNBUSDT",
+    "direction": "SELL",
+    "entry": 447.68,
+    "sl": 450.12885714285716,
+    "tp": 442.7822857142857,
+    "timestamp": "2026-12-08T00:48:36.131299+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1
+    }
+  },
+  {
+    "symbol": "SOLUSDT",
+    "direction": "SELL",
+    "entry": 58.97,
+    "sl": 59.37457142857143,
+    "tp": 58.16085714285715,
+    "timestamp": "2026-12-08T00:48:39.502275+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1
+    }
   }
 ]
