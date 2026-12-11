@@ -15559,13 +15559,14 @@
     "sl": 46833.99828571428,
     "tp": 45847.42342857143,
     "timestamp": "2026-12-11T03:53:07.907674+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1
-    }
+    },
+    "closed_time": "2026-12-11T20:27:59.113817+00:00"
   },
   {
     "symbol": "ETHUSDT",
@@ -15574,13 +15575,14 @@
     "sl": 1456.491142857143,
     "tp": 1424.6877142857143,
     "timestamp": "2026-12-11T03:53:09.687511+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1
-    }
+    },
+    "closed_time": "2026-12-11T20:27:59.113817+00:00"
   },
   {
     "symbol": "BNBUSDT",
@@ -15589,13 +15591,14 @@
     "sl": 442.5154285714286,
     "tp": 434.9991428571429,
     "timestamp": "2026-12-11T03:53:11.437642+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1
-    }
+    },
+    "closed_time": "2026-12-11T20:27:59.113817+00:00"
   },
   {
     "symbol": "SOLUSDT",
@@ -15604,13 +15607,14 @@
     "sl": 58.218857142857146,
     "tp": 56.992285714285714,
     "timestamp": "2026-12-11T03:53:13.203344+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1
-    }
+    },
+    "closed_time": "2026-12-11T20:27:59.113817+00:00"
   },
   {
     "symbol": "XRPUSDT",
@@ -15619,6 +15623,22 @@
     "sl": 0.78232,
     "tp": 0.76936,
     "timestamp": "2026-12-11T03:53:14.949313+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1
+    },
+    "closed_time": "2026-12-11T20:27:59.113817+00:00"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "direction": "SELL",
+    "entry": 56.06,
+    "sl": 56.42514285714286,
+    "tp": 55.32971428571429,
+    "timestamp": "2026-12-11T20:28:13.498975+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
