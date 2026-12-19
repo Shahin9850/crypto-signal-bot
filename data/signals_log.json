@@ -15751,6 +15751,23 @@
     "sl": 1548.3125714285713,
     "tp": 1595.4648571428572,
     "timestamp": "2026-12-19T01:59:04.669454+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-19T07:42:41.083291+00:00"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "direction": "BUY",
+    "entry": 1570.45,
+    "sl": 1562.3165714285715,
+    "tp": 1586.7168571428572,
+    "timestamp": "2026-12-19T07:42:45.377126+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
