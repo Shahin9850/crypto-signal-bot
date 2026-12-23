@@ -15794,5 +15794,21 @@
       "sentiment": 1
     },
     "closed_time": "2026-12-20T22:22:50.000192+00:00"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "direction": "BUY",
+    "entry": 1525.07,
+    "sl": 1515.9002857142857,
+    "tp": 1543.4094285714284,
+    "timestamp": "2026-12-23T23:51:57.068472+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
   }
 ]
