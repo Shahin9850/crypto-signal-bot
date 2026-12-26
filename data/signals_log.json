@@ -16403,6 +16403,89 @@
     "sl": 49307.673428571434,
     "tp": 49723.733142857134,
     "timestamp": "2026-12-26T15:31:37.706867+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-26T19:43:11.597319+00:00"
+  },
+  {
+    "symbol": "BNBUSDT",
+    "direction": "BUY",
+    "entry": 467.3,
+    "sl": 466.16,
+    "tp": 469.58000000000004,
+    "timestamp": "2026-12-26T15:31:41.725863+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-26T19:43:11.597319+00:00"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "direction": "BUY",
+    "entry": 60.17,
+    "sl": 60.01228571428572,
+    "tp": 60.48542857142858,
+    "timestamp": "2026-12-26T15:31:43.691879+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "rsi_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-26T19:43:11.597319+00:00"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "direction": "BUY",
+    "entry": 0.8078,
+    "sl": 0.8052714285714285,
+    "tp": 0.8128571428571428,
+    "timestamp": "2026-12-26T15:31:45.459963+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-26T19:43:11.597319+00:00"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "direction": "BUY",
+    "entry": 49461.99,
+    "sl": 49325.017714285714,
+    "tp": 49735.93457142857,
+    "timestamp": "2026-12-26T19:43:17.363586+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "direction": "BUY",
+    "entry": 1579.29,
+    "sl": 1574.2997142857143,
+    "tp": 1589.2705714285714,
+    "timestamp": "2026-12-26T19:43:19.542839+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
@@ -16415,10 +16498,10 @@
   {
     "symbol": "BNBUSDT",
     "direction": "BUY",
-    "entry": 467.3,
-    "sl": 466.16,
-    "tp": 469.58000000000004,
-    "timestamp": "2026-12-26T15:31:41.725863+00:00",
+    "entry": 467.1,
+    "sl": 465.96000000000004,
+    "tp": 469.38000000000005,
+    "timestamp": "2026-12-26T19:43:21.771191+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
@@ -16431,14 +16514,13 @@
   {
     "symbol": "SOLUSDT",
     "direction": "BUY",
-    "entry": 60.17,
-    "sl": 60.01228571428572,
-    "tp": 60.48542857142858,
-    "timestamp": "2026-12-26T15:31:43.691879+00:00",
+    "entry": 60.28,
+    "sl": 60.07685714285714,
+    "tp": 60.68628571428571,
+    "timestamp": "2026-12-26T19:43:24.040903+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
-      "rsi_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1,
       "sentiment": 1
@@ -16447,14 +16529,15 @@
   {
     "symbol": "XRPUSDT",
     "direction": "BUY",
-    "entry": 0.8078,
-    "sl": 0.8052714285714285,
-    "tp": 0.8128571428571428,
-    "timestamp": "2026-12-26T15:31:45.459963+00:00",
+    "entry": 0.8065,
+    "sl": 0.8038171428571429,
+    "tp": 0.8118657142857143,
+    "timestamp": "2026-12-26T19:43:26.277710+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
+      "macd_1h": 1,
       "entry_15m": 1,
       "sentiment": 1
     }
