@@ -16554,13 +16554,14 @@
     "sl": 49180.99,
     "tp": 49671.4,
     "timestamp": "2026-12-26T23:04:27.721683+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "entry_15m": 1,
       "sentiment": 1
-    }
+    },
+    "closed_time": "2026-12-27T02:33:56.210731+00:00"
   },
   {
     "symbol": "ETHUSDT",
@@ -16585,14 +16586,15 @@
     "sl": 465.4971428571429,
     "tp": 469.4057142857143,
     "timestamp": "2026-12-26T23:04:31.236653+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1,
       "sentiment": 1
-    }
+    },
+    "closed_time": "2026-12-27T02:33:56.210731+00:00"
   },
   {
     "symbol": "XRPUSDT",
@@ -16601,13 +16603,29 @@
     "sl": 0.8025857142857143,
     "tp": 0.8113285714285714,
     "timestamp": "2026-12-26T23:04:34.217699+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1,
       "sr_proximity": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-27T02:33:56.210731+00:00"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "direction": "BUY",
+    "entry": 1576.22,
+    "sl": 1572.1357142857144,
+    "tp": 1584.3885714285714,
+    "timestamp": "2026-12-27T02:34:01.980709+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
       "sentiment": 1
     }
   }
