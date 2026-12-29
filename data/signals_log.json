@@ -16848,13 +16848,14 @@
     "sl": 461.60571428571427,
     "tp": 466.3885714285714,
     "timestamp": "2026-12-29T09:06:25.246269+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "macd_1h": 1,
       "entry_15m": 1,
       "sentiment": 1
-    }
+    },
+    "closed_time": "2026-12-29T17:15:08.127158+00:00"
   },
   {
     "symbol": "SOLUSDT",
@@ -16863,12 +16864,28 @@
     "sl": 59.669714285714285,
     "tp": 60.51057142857143,
     "timestamp": "2026-12-29T09:06:27.340288+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "sentiment": 1
+    },
+    "closed_time": "2026-12-29T17:15:08.127158+00:00"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "direction": "SELL",
+    "entry": 0.7487,
+    "sl": 0.7528657142857144,
+    "tp": 0.7403685714285715,
+    "timestamp": "2026-12-29T17:15:17.036702+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1
     }
   }
 ]
