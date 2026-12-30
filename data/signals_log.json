@@ -16888,5 +16888,50 @@
       "entry_15m": 1
     },
     "closed_time": "2026-12-29T22:44:06.914236+00:00"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "direction": "BUY",
+    "entry": 48243.29,
+    "sl": 48028.249142857145,
+    "tp": 48673.37171428571,
+    "timestamp": "2026-12-30T03:02:39.881533+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "direction": "BUY",
+    "entry": 1545.68,
+    "sl": 1539.2257142857143,
+    "tp": 1558.5885714285714,
+    "timestamp": "2026-12-30T03:02:41.966859+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
+  },
+  {
+    "symbol": "SOLUSDT",
+    "direction": "BUY",
+    "entry": 59.45,
+    "sl": 59.18600000000001,
+    "tp": 59.978,
+    "timestamp": "2026-12-30T03:02:45.745121+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
   }
 ]
