@@ -17060,13 +17060,14 @@
     "sl": 50698.983428571424,
     "tp": 51852.05314285714,
     "timestamp": "2026-12-31T03:53:56.020542+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "sentiment": 1
-    }
+    },
+    "closed_time": "2026-12-31T11:56:07.745213+00:00"
   },
   {
     "symbol": "ETHUSDT",
@@ -17075,6 +17076,54 @@
     "sl": 1632.028,
     "tp": 1671.5739999999998,
     "timestamp": "2026-12-31T03:53:58.147580+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-31T11:56:07.745213+00:00"
+  },
+  {
+    "symbol": "BNBUSDT",
+    "direction": "BUY",
+    "entry": 476.9,
+    "sl": 473.95142857142855,
+    "tp": 482.79714285714283,
+    "timestamp": "2026-12-31T03:54:00.338283+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-31T11:56:07.745213+00:00"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "direction": "BUY",
+    "entry": 61.23,
+    "sl": 60.78942857142857,
+    "tp": 62.11114285714285,
+    "timestamp": "2026-12-31T03:54:02.519277+00:00",
+    "status": "loss",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "macd_1h": 1,
+      "sentiment": 1
+    },
+    "closed_time": "2026-12-31T11:56:07.745213+00:00"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "direction": "BUY",
+    "entry": 51074.2,
+    "sl": 50847.71799999999,
+    "tp": 51527.164,
+    "timestamp": "2026-12-31T11:56:13.527717+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
@@ -17086,10 +17135,10 @@
   {
     "symbol": "BNBUSDT",
     "direction": "BUY",
-    "entry": 476.9,
-    "sl": 473.95142857142855,
-    "tp": 482.79714285714283,
-    "timestamp": "2026-12-31T03:54:00.338283+00:00",
+    "entry": 474.8,
+    "sl": 473.04285714285714,
+    "tp": 478.31428571428575,
+    "timestamp": "2026-12-31T11:56:17.555704+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
@@ -17101,10 +17150,10 @@
   {
     "symbol": "SOLUSDT",
     "direction": "BUY",
-    "entry": 61.23,
-    "sl": 60.78942857142857,
-    "tp": 62.11114285714285,
-    "timestamp": "2026-12-31T03:54:02.519277+00:00",
+    "entry": 61.44,
+    "sl": 61.16057142857142,
+    "tp": 61.99885714285714,
+    "timestamp": "2026-12-31T11:56:19.814439+00:00",
     "status": "open",
     "factors": {
       "trend_4h": 1,
