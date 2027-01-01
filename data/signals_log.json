@@ -17172,12 +17172,58 @@
     "sl": 0.7422914285714286,
     "tp": 0.7351171428571428,
     "timestamp": "2027-01-01T00:56:59.868419+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "macd_1h": 1,
       "entry_15m": 1
+    },
+    "closed_time": "2027-01-01T07:56:02.497606+00:00"
+  },
+  {
+    "symbol": "BTCUSDT",
+    "direction": "BUY",
+    "entry": 49451.84,
+    "sl": 49352.095142857135,
+    "tp": 49651.32971428571,
+    "timestamp": "2027-01-01T07:56:05.876430+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "direction": "BUY",
+    "entry": 1601.19,
+    "sl": 1596.9377142857143,
+    "tp": 1609.6945714285714,
+    "timestamp": "2027-01-01T07:56:07.621106+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "trend_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
+    }
+  },
+  {
+    "symbol": "SOLUSDT",
+    "direction": "BUY",
+    "entry": 60.21,
+    "sl": 60.03257142857143,
+    "tp": 60.56485714285714,
+    "timestamp": "2027-01-01T07:56:10.780148+00:00",
+    "status": "open",
+    "factors": {
+      "trend_4h": 1,
+      "macd_1h": 1,
+      "entry_15m": 1,
+      "sentiment": 1
     }
   }
 ]
