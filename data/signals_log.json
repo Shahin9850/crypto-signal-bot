@@ -17270,13 +17270,14 @@
     "sl": 1565.3422857142857,
     "tp": 1598.3054285714286,
     "timestamp": "2027-01-01T22:23:46.901473+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "sr_proximity": 1,
       "sentiment": 1
-    }
+    },
+    "closed_time": "2027-01-02T02:49:10.555383+00:00"
   },
   {
     "symbol": "SOLUSDT",
@@ -17285,12 +17286,13 @@
     "sl": 59.09571428571429,
     "tp": 60.36857142857143,
     "timestamp": "2027-01-01T22:23:51.652459+00:00",
-    "status": "open",
+    "status": "loss",
     "factors": {
       "trend_4h": 1,
       "trend_1h": 1,
       "sr_proximity": 1,
       "sentiment": 1
-    }
+    },
+    "closed_time": "2027-01-02T02:49:10.555383+00:00"
   }
 ]
